@@ -1,0 +1,833 @@
+{
+  "groupName": "Moobs test",
+  "timezone": "America/Denver",
+  "prompt": "Daily workout check. How did she go?",
+  "postTime": "19:00",
+  "enabled": true,
+  "today": "2026-12-26",
+  "generatedAt": "2026-12-26T07:00:20.698Z",
+  "levels": {
+    "easy": {
+      "key": "easy",
+      "emoji": "🍰",
+      "label": "Light",
+      "description": "Light",
+      "points": 1,
+      "color": "#f5efe2",
+      "softBg": "rgba(245, 239, 226, 0.16)",
+      "aliases": [
+        "🍰"
+      ]
+    },
+    "solid": {
+      "key": "solid",
+      "emoji": "💪",
+      "label": "Solid",
+      "description": "Solid",
+      "points": 2,
+      "color": "#facc15",
+      "softBg": "rgba(250, 204, 21, 0.16)",
+      "aliases": [
+        "💪"
+      ]
+    },
+    "intense": {
+      "key": "intense",
+      "emoji": "🔥",
+      "label": "Intense",
+      "description": "Intense",
+      "points": 3,
+      "color": "#f04a1d",
+      "softBg": "rgba(240, 74, 29, 0.18)",
+      "aliases": [
+        "🔥"
+      ]
+    }
+  },
+  "dates": [
+    {
+      "date": "2026-09-28",
+      "dayOfWeek": "Mon",
+      "month": "Sep",
+      "dayNum": 28,
+      "label": "Mon, Sep 28"
+    },
+    {
+      "date": "2026-09-29",
+      "dayOfWeek": "Tue",
+      "month": "Sep",
+      "dayNum": 29,
+      "label": "Tue, Sep 29"
+    },
+    {
+      "date": "2026-09-30",
+      "dayOfWeek": "Wed",
+      "month": "Sep",
+      "dayNum": 30,
+      "label": "Wed, Sep 30"
+    },
+    {
+      "date": "2026-10-01",
+      "dayOfWeek": "Thu",
+      "month": "Oct",
+      "dayNum": 1,
+      "label": "Thu, Oct 1"
+    },
+    {
+      "date": "2026-10-02",
+      "dayOfWeek": "Fri",
+      "month": "Oct",
+      "dayNum": 2,
+      "label": "Fri, Oct 2"
+    },
+    {
+      "date": "2026-10-03",
+      "dayOfWeek": "Sat",
+      "month": "Oct",
+      "dayNum": 3,
+      "label": "Sat, Oct 3"
+    },
+    {
+      "date": "2026-10-04",
+      "dayOfWeek": "Sun",
+      "month": "Oct",
+      "dayNum": 4,
+      "label": "Sun, Oct 4"
+    },
+    {
+      "date": "2026-10-05",
+      "dayOfWeek": "Mon",
+      "month": "Oct",
+      "dayNum": 5,
+      "label": "Mon, Oct 5"
+    },
+    {
+      "date": "2026-10-06",
+      "dayOfWeek": "Tue",
+      "month": "Oct",
+      "dayNum": 6,
+      "label": "Tue, Oct 6"
+    },
+    {
+      "date": "2026-10-07",
+      "dayOfWeek": "Wed",
+      "month": "Oct",
+      "dayNum": 7,
+      "label": "Wed, Oct 7"
+    },
+    {
+      "date": "2026-10-08",
+      "dayOfWeek": "Thu",
+      "month": "Oct",
+      "dayNum": 8,
+      "label": "Thu, Oct 8"
+    },
+    {
+      "date": "2026-10-09",
+      "dayOfWeek": "Fri",
+      "month": "Oct",
+      "dayNum": 9,
+      "label": "Fri, Oct 9"
+    },
+    {
+      "date": "2026-10-10",
+      "dayOfWeek": "Sat",
+      "month": "Oct",
+      "dayNum": 10,
+      "label": "Sat, Oct 10"
+    },
+    {
+      "date": "2026-10-11",
+      "dayOfWeek": "Sun",
+      "month": "Oct",
+      "dayNum": 11,
+      "label": "Sun, Oct 11"
+    },
+    {
+      "date": "2026-10-12",
+      "dayOfWeek": "Mon",
+      "month": "Oct",
+      "dayNum": 12,
+      "label": "Mon, Oct 12"
+    },
+    {
+      "date": "2026-10-13",
+      "dayOfWeek": "Tue",
+      "month": "Oct",
+      "dayNum": 13,
+      "label": "Tue, Oct 13"
+    },
+    {
+      "date": "2026-10-14",
+      "dayOfWeek": "Wed",
+      "month": "Oct",
+      "dayNum": 14,
+      "label": "Wed, Oct 14"
+    },
+    {
+      "date": "2026-10-15",
+      "dayOfWeek": "Thu",
+      "month": "Oct",
+      "dayNum": 15,
+      "label": "Thu, Oct 15"
+    },
+    {
+      "date": "2026-10-16",
+      "dayOfWeek": "Fri",
+      "month": "Oct",
+      "dayNum": 16,
+      "label": "Fri, Oct 16"
+    },
+    {
+      "date": "2026-10-17",
+      "dayOfWeek": "Sat",
+      "month": "Oct",
+      "dayNum": 17,
+      "label": "Sat, Oct 17"
+    },
+    {
+      "date": "2026-10-18",
+      "dayOfWeek": "Sun",
+      "month": "Oct",
+      "dayNum": 18,
+      "label": "Sun, Oct 18"
+    },
+    {
+      "date": "2026-10-19",
+      "dayOfWeek": "Mon",
+      "month": "Oct",
+      "dayNum": 19,
+      "label": "Mon, Oct 19"
+    },
+    {
+      "date": "2026-10-20",
+      "dayOfWeek": "Tue",
+      "month": "Oct",
+      "dayNum": 20,
+      "label": "Tue, Oct 20"
+    },
+    {
+      "date": "2026-10-21",
+      "dayOfWeek": "Wed",
+      "month": "Oct",
+      "dayNum": 21,
+      "label": "Wed, Oct 21"
+    },
+    {
+      "date": "2026-10-22",
+      "dayOfWeek": "Thu",
+      "month": "Oct",
+      "dayNum": 22,
+      "label": "Thu, Oct 22"
+    },
+    {
+      "date": "2026-10-23",
+      "dayOfWeek": "Fri",
+      "month": "Oct",
+      "dayNum": 23,
+      "label": "Fri, Oct 23"
+    },
+    {
+      "date": "2026-10-24",
+      "dayOfWeek": "Sat",
+      "month": "Oct",
+      "dayNum": 24,
+      "label": "Sat, Oct 24"
+    },
+    {
+      "date": "2026-10-25",
+      "dayOfWeek": "Sun",
+      "month": "Oct",
+      "dayNum": 25,
+      "label": "Sun, Oct 25"
+    },
+    {
+      "date": "2026-10-26",
+      "dayOfWeek": "Mon",
+      "month": "Oct",
+      "dayNum": 26,
+      "label": "Mon, Oct 26"
+    },
+    {
+      "date": "2026-10-27",
+      "dayOfWeek": "Tue",
+      "month": "Oct",
+      "dayNum": 27,
+      "label": "Tue, Oct 27"
+    },
+    {
+      "date": "2026-10-28",
+      "dayOfWeek": "Wed",
+      "month": "Oct",
+      "dayNum": 28,
+      "label": "Wed, Oct 28"
+    },
+    {
+      "date": "2026-10-29",
+      "dayOfWeek": "Thu",
+      "month": "Oct",
+      "dayNum": 29,
+      "label": "Thu, Oct 29"
+    },
+    {
+      "date": "2026-10-30",
+      "dayOfWeek": "Fri",
+      "month": "Oct",
+      "dayNum": 30,
+      "label": "Fri, Oct 30"
+    },
+    {
+      "date": "2026-10-31",
+      "dayOfWeek": "Sat",
+      "month": "Oct",
+      "dayNum": 31,
+      "label": "Sat, Oct 31"
+    },
+    {
+      "date": "2026-11-01",
+      "dayOfWeek": "Sun",
+      "month": "Nov",
+      "dayNum": 1,
+      "label": "Sun, Nov 1"
+    },
+    {
+      "date": "2026-11-02",
+      "dayOfWeek": "Mon",
+      "month": "Nov",
+      "dayNum": 2,
+      "label": "Mon, Nov 2"
+    },
+    {
+      "date": "2026-11-03",
+      "dayOfWeek": "Tue",
+      "month": "Nov",
+      "dayNum": 3,
+      "label": "Tue, Nov 3"
+    },
+    {
+      "date": "2026-11-04",
+      "dayOfWeek": "Wed",
+      "month": "Nov",
+      "dayNum": 4,
+      "label": "Wed, Nov 4"
+    },
+    {
+      "date": "2026-11-05",
+      "dayOfWeek": "Thu",
+      "month": "Nov",
+      "dayNum": 5,
+      "label": "Thu, Nov 5"
+    },
+    {
+      "date": "2026-11-06",
+      "dayOfWeek": "Fri",
+      "month": "Nov",
+      "dayNum": 6,
+      "label": "Fri, Nov 6"
+    },
+    {
+      "date": "2026-11-07",
+      "dayOfWeek": "Sat",
+      "month": "Nov",
+      "dayNum": 7,
+      "label": "Sat, Nov 7"
+    },
+    {
+      "date": "2026-11-08",
+      "dayOfWeek": "Sun",
+      "month": "Nov",
+      "dayNum": 8,
+      "label": "Sun, Nov 8"
+    },
+    {
+      "date": "2026-11-09",
+      "dayOfWeek": "Mon",
+      "month": "Nov",
+      "dayNum": 9,
+      "label": "Mon, Nov 9"
+    },
+    {
+      "date": "2026-11-10",
+      "dayOfWeek": "Tue",
+      "month": "Nov",
+      "dayNum": 10,
+      "label": "Tue, Nov 10"
+    },
+    {
+      "date": "2026-11-11",
+      "dayOfWeek": "Wed",
+      "month": "Nov",
+      "dayNum": 11,
+      "label": "Wed, Nov 11"
+    },
+    {
+      "date": "2026-11-12",
+      "dayOfWeek": "Thu",
+      "month": "Nov",
+      "dayNum": 12,
+      "label": "Thu, Nov 12"
+    },
+    {
+      "date": "2026-11-13",
+      "dayOfWeek": "Fri",
+      "month": "Nov",
+      "dayNum": 13,
+      "label": "Fri, Nov 13"
+    },
+    {
+      "date": "2026-11-14",
+      "dayOfWeek": "Sat",
+      "month": "Nov",
+      "dayNum": 14,
+      "label": "Sat, Nov 14"
+    },
+    {
+      "date": "2026-11-15",
+      "dayOfWeek": "Sun",
+      "month": "Nov",
+      "dayNum": 15,
+      "label": "Sun, Nov 15"
+    },
+    {
+      "date": "2026-11-16",
+      "dayOfWeek": "Mon",
+      "month": "Nov",
+      "dayNum": 16,
+      "label": "Mon, Nov 16"
+    },
+    {
+      "date": "2026-11-17",
+      "dayOfWeek": "Tue",
+      "month": "Nov",
+      "dayNum": 17,
+      "label": "Tue, Nov 17"
+    },
+    {
+      "date": "2026-11-18",
+      "dayOfWeek": "Wed",
+      "month": "Nov",
+      "dayNum": 18,
+      "label": "Wed, Nov 18"
+    },
+    {
+      "date": "2026-11-19",
+      "dayOfWeek": "Thu",
+      "month": "Nov",
+      "dayNum": 19,
+      "label": "Thu, Nov 19"
+    },
+    {
+      "date": "2026-11-20",
+      "dayOfWeek": "Fri",
+      "month": "Nov",
+      "dayNum": 20,
+      "label": "Fri, Nov 20"
+    },
+    {
+      "date": "2026-11-21",
+      "dayOfWeek": "Sat",
+      "month": "Nov",
+      "dayNum": 21,
+      "label": "Sat, Nov 21"
+    },
+    {
+      "date": "2026-11-22",
+      "dayOfWeek": "Sun",
+      "month": "Nov",
+      "dayNum": 22,
+      "label": "Sun, Nov 22"
+    },
+    {
+      "date": "2026-11-23",
+      "dayOfWeek": "Mon",
+      "month": "Nov",
+      "dayNum": 23,
+      "label": "Mon, Nov 23"
+    },
+    {
+      "date": "2026-11-24",
+      "dayOfWeek": "Tue",
+      "month": "Nov",
+      "dayNum": 24,
+      "label": "Tue, Nov 24"
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfWeek": "Wed",
+      "month": "Nov",
+      "dayNum": 25,
+      "label": "Wed, Nov 25"
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfWeek": "Thu",
+      "month": "Nov",
+      "dayNum": 26,
+      "label": "Thu, Nov 26"
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfWeek": "Fri",
+      "month": "Nov",
+      "dayNum": 27,
+      "label": "Fri, Nov 27"
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfWeek": "Sat",
+      "month": "Nov",
+      "dayNum": 28,
+      "label": "Sat, Nov 28"
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfWeek": "Sun",
+      "month": "Nov",
+      "dayNum": 29,
+      "label": "Sun, Nov 29"
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfWeek": "Mon",
+      "month": "Nov",
+      "dayNum": 30,
+      "label": "Mon, Nov 30"
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfWeek": "Tue",
+      "month": "Dec",
+      "dayNum": 1,
+      "label": "Tue, Dec 1"
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "Wed",
+      "month": "Dec",
+      "dayNum": 2,
+      "label": "Wed, Dec 2"
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfWeek": "Thu",
+      "month": "Dec",
+      "dayNum": 3,
+      "label": "Thu, Dec 3"
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfWeek": "Fri",
+      "month": "Dec",
+      "dayNum": 4,
+      "label": "Fri, Dec 4"
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfWeek": "Sat",
+      "month": "Dec",
+      "dayNum": 5,
+      "label": "Sat, Dec 5"
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfWeek": "Sun",
+      "month": "Dec",
+      "dayNum": 6,
+      "label": "Sun, Dec 6"
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfWeek": "Mon",
+      "month": "Dec",
+      "dayNum": 7,
+      "label": "Mon, Dec 7"
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfWeek": "Tue",
+      "month": "Dec",
+      "dayNum": 8,
+      "label": "Tue, Dec 8"
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfWeek": "Wed",
+      "month": "Dec",
+      "dayNum": 9,
+      "label": "Wed, Dec 9"
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfWeek": "Thu",
+      "month": "Dec",
+      "dayNum": 10,
+      "label": "Thu, Dec 10"
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfWeek": "Fri",
+      "month": "Dec",
+      "dayNum": 11,
+      "label": "Fri, Dec 11"
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfWeek": "Sat",
+      "month": "Dec",
+      "dayNum": 12,
+      "label": "Sat, Dec 12"
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfWeek": "Sun",
+      "month": "Dec",
+      "dayNum": 13,
+      "label": "Sun, Dec 13"
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfWeek": "Mon",
+      "month": "Dec",
+      "dayNum": 14,
+      "label": "Mon, Dec 14"
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfWeek": "Tue",
+      "month": "Dec",
+      "dayNum": 15,
+      "label": "Tue, Dec 15"
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfWeek": "Wed",
+      "month": "Dec",
+      "dayNum": 16,
+      "label": "Wed, Dec 16"
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfWeek": "Thu",
+      "month": "Dec",
+      "dayNum": 17,
+      "label": "Thu, Dec 17"
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfWeek": "Fri",
+      "month": "Dec",
+      "dayNum": 18,
+      "label": "Fri, Dec 18"
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfWeek": "Sat",
+      "month": "Dec",
+      "dayNum": 19,
+      "label": "Sat, Dec 19"
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "month": "Dec",
+      "dayNum": 20,
+      "label": "Sun, Dec 20"
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "month": "Dec",
+      "dayNum": 21,
+      "label": "Mon, Dec 21"
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "month": "Dec",
+      "dayNum": 22,
+      "label": "Tue, Dec 22"
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "month": "Dec",
+      "dayNum": 23,
+      "label": "Wed, Dec 23"
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "month": "Dec",
+      "dayNum": 24,
+      "label": "Thu, Dec 24"
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "month": "Dec",
+      "dayNum": 25,
+      "label": "Fri, Dec 25"
+    },
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
+      "month": "Dec",
+      "dayNum": 26,
+      "label": "Sat, Dec 26"
+    }
+  ],
+  "summary": {
+    "totalMembers": 1,
+    "activeMembersLast7": 1,
+    "workoutsLast7": 3,
+    "effortTotal7": 4,
+    "groupEffortAvg7": 1.3,
+    "workoutsLast30": 3,
+    "avgWorkoutsPerWeek": 1,
+    "rollingConsistencyPct": 14,
+    "intensityTotals7": {
+      "easy": 2,
+      "solid": 1,
+      "intense": 0
+    },
+    "intensityTotals30": {
+      "easy": 2,
+      "solid": 1,
+      "intense": 0
+    }
+  },
+  "members": [
+    {
+      "id": "m_873e9e01ca",
+      "name": "Jeff",
+      "initials": "JE",
+      "workoutsLast7": 3,
+      "effortLast7": 1.3,
+      "workoutsLast21": 3,
+      "workoutsLast30": 3,
+      "totalWorkouts": 3,
+      "weeklyAvg": 1,
+      "counts7": {
+        "easy": 2,
+        "solid": 1,
+        "intense": 0
+      },
+      "counts30": {
+        "easy": 2,
+        "solid": 1,
+        "intense": 0
+      },
+      "days": {
+        "2026-12-21": "easy",
+        "2026-12-23": "easy",
+        "2026-12-24": "solid"
+      }
+    }
+  ],
+  "recentDays": [
+    {
+      "date": "2026-12-26",
+      "dayOfWeek": "Sat",
+      "month": "Dec",
+      "dayNum": 26,
+      "label": "Sat, Dec 26",
+      "isToday": true,
+      "workoutCount": 0,
+      "byLevel": {
+        "easy": [],
+        "solid": [],
+        "intense": []
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfWeek": "Fri",
+      "month": "Dec",
+      "dayNum": 25,
+      "label": "Fri, Dec 25",
+      "isToday": false,
+      "workoutCount": 0,
+      "byLevel": {
+        "easy": [],
+        "solid": [],
+        "intense": []
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfWeek": "Thu",
+      "month": "Dec",
+      "dayNum": 24,
+      "label": "Thu, Dec 24",
+      "isToday": false,
+      "workoutCount": 1,
+      "byLevel": {
+        "easy": [],
+        "solid": [
+          "Jeff"
+        ],
+        "intense": []
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfWeek": "Wed",
+      "month": "Dec",
+      "dayNum": 23,
+      "label": "Wed, Dec 23",
+      "isToday": false,
+      "workoutCount": 1,
+      "byLevel": {
+        "easy": [
+          "Jeff"
+        ],
+        "solid": [],
+        "intense": []
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfWeek": "Tue",
+      "month": "Dec",
+      "dayNum": 22,
+      "label": "Tue, Dec 22",
+      "isToday": false,
+      "workoutCount": 0,
+      "byLevel": {
+        "easy": [],
+        "solid": [],
+        "intense": []
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfWeek": "Mon",
+      "month": "Dec",
+      "dayNum": 21,
+      "label": "Mon, Dec 21",
+      "isToday": false,
+      "workoutCount": 1,
+      "byLevel": {
+        "easy": [
+          "Jeff"
+        ],
+        "solid": [],
+        "intense": []
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfWeek": "Sun",
+      "month": "Dec",
+      "dayNum": 20,
+      "label": "Sun, Dec 20",
+      "isToday": false,
+      "workoutCount": 0,
+      "byLevel": {
+        "easy": [],
+        "solid": [],
+        "intense": []
+      }
+    }
+  ]
+}
